@@ -1,61 +1,52 @@
 body {
-  font-family: 'Segoe UI', Arial, sans-serif;
-  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
   margin: 0;
   padding: 20px;
 }
 
 h1 {
   text-align: center;
-  color: #2c3e50;
+  color: #333;
   margin-bottom: 40px;
 }
 
-/* Common styling for all city boxes */
+/* Card style for ALL cities - simple and clean */
 #punebox, #hydbox, #banglorebox, #noidabox {
   width: 80%;
-  max-width: 900px;
+  max-width: 800px;
   margin: 40px auto;
-  padding: 40px;
-  border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  color: white;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-#punebox:hover, #hydbox:hover, #banglorebox:hover, #noidabox:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
 #punebox h2, #hydbox h2, #banglorebox h2, #noidabox h2 {
-  font-size: 2.8em;
-  margin-bottom: 20px;
-  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+  font-size: 2.2em;
+  margin-bottom: 15px;
 }
 
 #punebox p, #hydbox p, #banglorebox p, #noidabox p {
-  font-size: 1.3em;
-  line-height: 1.8;
-  background-color: rgba(0, 0, 0, 0.3);
-  padding: 20px;
-  border-radius: 12px;
+  font-size: 1.2em;
+  line-height: 1.7;
+  color: #444;
 }
 
-/* Individual elegant colors for each city */
+/* Simple unique accent color for each city (top border) */
 #punebox {
-  background: linear-gradient(135deg, #FF8A00, #e52e71);
+  border-top: 8px solid #ff6b00;  /* Orange */
 }
 
 #hydbox {
-  background: linear-gradient(135deg, #00C9FF, #92FE9D);
+  border-top: 8px solid #00a1d6;  /* Blue */
 }
 
 #banglorebox {
-  background: linear-gradient(135deg, #43CEA2, #185a9d);
+  border-top: 8px solid #34a853;  /* Green */
 }
 
 #noidabox {
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-top: 8px solid #9c27b0;  /* Purple */
 }
