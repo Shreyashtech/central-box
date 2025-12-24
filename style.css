@@ -1,0 +1,49 @@
+/* General styling for all city boxes */
+#punebox, #hydbox, #banglorebox, #noidabox {
+  width: 80%;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+#punebox h2, #hydbox h2, #banglorebox h2, #noidabox h2 {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+#punebox p, #hydbox p, #banglorebox p, #noidabox p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Individual city styles with background images */
+#punebox {
+  background-image: url('https://tribestays.com/wp-content/uploads/2025/07/it-parks-pune.jpg');
+  border: 5px solid #FF6B00; /* Vibrant orange for Pune */
+}
+
+#hydbox {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/15/MindSpace_campus_in_Hyderabad%2C_India.jpg');
+  border: 5px solid #00A1D6; /* Teal blue for Hyderabad */
+}
+
+#banglorebox {
+  background-image: url('https://www.shutterstock.com/image-photo/bangalore-india-march-3-2011-600nw-2537820059.jpg');
+  border: 5px solid #34A853; /* Green for Bengaluru */
+}
+
+#noidabox {
+  background-image: url('https://i.ytimg.com/vi/wp-Y1tibGcc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCXOlM6GmbNlEYThE2d6OzjAxmxWA');
+  border: 5px solid #9C27B0; /* Purple for Noida */
+}
